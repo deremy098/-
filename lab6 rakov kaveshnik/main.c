@@ -1,0 +1,6 @@
+#include "filelib.h"
+int  main() {
+save_message("log.txt", "Start!\n");
+save_message("log.txt", "Succes!\n");
+return 0;
+}
